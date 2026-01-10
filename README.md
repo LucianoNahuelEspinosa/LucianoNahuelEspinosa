@@ -37,9 +37,9 @@ Soy una persona apasionada por el aprendizaje continuo y las nuevas tecnologías
 ## 📊 Others Activities / Otras Actividades
 
 **GitHub Activity Delsud (2024)** 
-🔗 [GitHub Enterprise Profile](https://github.com/devmercyblack)
+🔗 [GitHub Enterprise Profile](https://github.com/devmercyblack?tab=overview&from=2024-12-01&to=2024-12-31)
 
-**GitLab Activity Delsud (2024-pres)**
+**GitLab Activity Delsud (2025-pres)**
 🔗 [GitLab Enterprise Profile](https://dev.fourcapital.com.ar/luchoespinosa)
 
 ---
