@@ -27,10 +27,10 @@ Soy una persona apasionada por el aprendizaje continuo y las nuevas tecnologías
 - **Languages**: HTML, CSS, JavaScript, TypeScript, PHP, C# (Unity3D), Processing (Java)
 - **Frontend**: React, Next.js, SASS, Tailwind, Bootstrap
 - **Backend**: Node.js, Express, Laravel
-- **Databases**: MySQL, PostgreSQL, Firebase
+- **Databases**: MySQL, MariaDB, PostgreSQL, Firebase
 - **Mobile**: React Native
 - **Desktop**: Electron.js
-- **Tools**: Git, Linux, Agile/Scrum, Figma, Blender, Wordpress, Filezilla, Sequelize, Unity3D
+- **Tools**: Git, Linux, Agile/Scrum, Figma, Blender, Wordpress, Filezilla, Sequelize, Unity3D, Mikro ORM
 
 ---
 
